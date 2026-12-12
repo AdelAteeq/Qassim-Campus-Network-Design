@@ -1,0 +1,9 @@
+﻿Phase,Run,From,To,Sent,Received,Lost,Capture time (local),Evidence
+Baseline,1,PC-IT1,197.12.23.20,4,3,1,2026-12-13T01:29:47,baseline13.jpg
+Baseline,2,PC-IT1,197.12.23.20,4,4,0,2026-12-13T01:29:47,baseline13.jpg
+Isolated,1,PC-IT1,197.12.23.20,4,0,4,2026-12-13T01:32:53,transition13.jpg
+Isolated,2,PC-IT1,197.12.23.20,4,3,1,2026-12-13T01:34:37,retry13.jpg
+Isolated,3,PC-IT1,197.12.23.20,4,4,0,2026-12-13T01:35:00,failover13.jpg
+Restored,1,PC-IT1,197.12.23.20,4,0,4,2026-12-13T01:37:00,restoreping13.jpg
+Restored,2,PC-IT1,197.12.23.20,4,3,1,2026-12-13T01:37:22,repeat13.jpg
+Restored,3,PC-IT1,197.12.23.20,4,4,0,2026-12-13T01:37:33,recovered13.jpg

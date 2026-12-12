@@ -60,7 +60,19 @@ The remaining 136 addresses are reserved for future expansion. This is an academ
 
 On 12 December 2026, 27 of 30 required paths answered the first ICMP Simple PDU. Three answered on retry. Each probe represents one packet. IT1 also reached the server over HTTP.
 
-IT1 reached CS1 with the IT access switch's Fa0/23 down and again after restoration. During CORE-SW1 isolation, CORE-SW2 became active for all 11 HSRP groups. IT1 to CS1 failed three times during isolation and twice after restoration (events 40–44). Forwarding recovery remains unresolved. The saved simulation preserves the original port states.
+IT1 reached CS1 with the IT access switch's Fa0/23 down and again after restoration. During CORE-SW1 isolation, CORE-SW2 became active for all 11 HSRP groups. IT1 to CS1 failed three times during isolation and twice after restoration (events 40–44). A follow-up on 13 December confirmed recovery during isolation and after restoration. The saved simulation preserves the original port states.
+
+### Core retest on 13 December 2026
+
+[Eight four-echo runs](verification/Core_retest.csv) from PC-IT1 to PC-CS1 in Packet Tracer 9.0.0
+
+| CORE-SW1 state | Replies by run | Total |
+| --- | --- | --- |
+| Baseline | 3/4, 4/4 | 7/8 |
+| Fa0/1–5 and Gi0/1 disabled | 0/4, 3/4, 4/4 | 7/12 |
+| Six interfaces restored | 0/4, 3/4, 4/4 | 7/12 |
+
+CORE-SW2 became active for all 11 HSRP groups and the spanning-tree root for VLANs 10 and 20. Both client networks were connected routes. Both hosts appeared in ARP. CORE-SW1 returned to Active for VLANs 10 and 20 after restoration. The test confirms forwarding recovery with transient loss. It does not establish the exact convergence time or isolate the cause of each timeout. No permanent configuration change was needed. VLAN, trunk and interface checks were completed on the IT, CS and CE access switches.
 
 The public report includes cropped simulator captures. Evidence filenames in the CSV files refer to the private archive. Physical routes and building locations remain unverified.
 
