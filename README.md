@@ -46,6 +46,7 @@ The remaining 136 addresses are reserved for future expansion. This is an academ
 | --- | --- |
 | `simulation/QU_Network.pkt` | Configured network project |
 | `diagrams/QU_Implemented.drawio` | Editable topology with 47 Ethernet links |
+| [Site links](diagrams/QU_Site_Links.drawio) | Editable conceptual overlay without the private map background |
 | `verification/` | Addressing, link inventory, path matrix and individual ICMP events |
 | `docs/QU_Design_Report.pdf` | Addressing plan, implementation, verification captures and design benefits |
 
@@ -74,7 +75,7 @@ IT1 reached CS1 with the IT access switch's Fa0/23 down and again after restorat
 
 CORE-SW2 became active for all 11 HSRP groups and the spanning-tree root for VLANs 10 and 20. Both client networks were connected routes. Both hosts appeared in ARP. CORE-SW1 returned to Active for VLANs 10 and 20 after restoration. The test confirms forwarding recovery with transient loss. It does not establish the exact convergence time or isolate the cause of each timeout. No permanent configuration change was needed. VLAN, trunk and interface checks were completed on the IT, CS and CE access switches.
 
-The public report includes cropped simulator captures. Evidence filenames in the CSV files refer to the private archive. Physical routes and building locations remain unverified.
+The public report includes cropped simulator captures. Evidence filenames in the CSV files refer to the private archive. The [site register](verification/Site_links.csv) identifies a primary and a distinct backup aggregation node for all eight colleges. These numbers identify objects in the site drawing, separate from the Packet Tracer switch numbering. The Arabic Language links now terminate on the switch symbol, with the label self-loop removed. Solid blue and dashed red distinguish the two paths. Physical routes and building locations remain unverified.
 
 ## Design benefits
 
