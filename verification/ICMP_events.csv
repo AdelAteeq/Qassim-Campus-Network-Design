@@ -1,0 +1,46 @@
+﻿PDU ID,Source,Destination,Condition,Result,Sent,Replies,Lost,Capture time (local),Evidence
+0,PC-IT1,PC-CS1,Initial,Failed,1,0,1,2026-12-12T21:54:24,events.jpg
+1,PC-IT1,PC-CS1,Repeat,Successful,1,1,0,2026-12-12T21:54:24,events.jpg
+2,PC-IT1,Server,Initial,Failed,1,0,1,2026-12-12T21:54:24,events.jpg
+3,PC-IT1,Server,Repeat,Successful,1,1,0,2026-12-12T21:54:24,events.jpg
+4,PC-IT1,PC-CE1,Initial,Failed,1,0,1,2026-12-12T21:54:24,events.jpg
+5,PC-IT1,PC-CE1,Repeat,Successful,1,1,0,2026-12-12T21:54:24,events.jpg
+6,PC-ENG,PC-ARAB,Initial,Failed,1,0,1,2026-12-12T21:55:43,pairs01.jpg
+7,PC-ENG,PC-ARAB,Repeat,Successful,1,1,0,2026-12-12T21:55:43,pairs01.jpg
+8,PC-ENG,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+9,PC-ARAB,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+10,PC-MED,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+11,PC-BUS,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+12,PC-DENT,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+13,PC-SHARIA,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+14,PC-ARCH,Server,Normal,Successful,1,1,0,2026-12-12T21:59:46,server2.jpg
+15,PC-ENG,PC-MED,Normal,Successful,1,1,0,2026-12-12T22:01:35,pairs02.jpg
+16,PC-ENG,PC-BUS,Normal,Successful,1,1,0,2026-12-12T22:01:35,pairs02.jpg
+17,PC-ENG,PC-DENT,Normal,Successful,1,1,0,2026-12-12T22:01:35,pairs02.jpg
+18,PC-ENG,PC-SHARIA,Normal,Successful,1,1,0,2026-12-12T22:01:35,pairs02.jpg
+19,PC-ENG,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:01:35,pairs02.jpg
+20,PC-ARAB,PC-MED,Normal,Successful,1,1,0,2026-12-12T22:03:26,pairs03.jpg
+21,PC-ARAB,PC-BUS,Normal,Successful,1,1,0,2026-12-12T22:03:26,pairs03.jpg
+22,PC-ARAB,PC-DENT,Normal,Successful,1,1,0,2026-12-12T22:03:26,pairs03.jpg
+23,PC-ARAB,PC-SHARIA,Normal,Successful,1,1,0,2026-12-12T22:03:26,pairs03.jpg
+24,PC-ARAB,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:03:26,pairs03.jpg
+25,PC-MED,PC-BUS,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+26,PC-MED,PC-DENT,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+27,PC-MED,PC-SHARIA,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+28,PC-MED,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+29,PC-BUS,PC-DENT,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+30,PC-BUS,PC-SHARIA,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+31,PC-BUS,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:05:51,pairs04.jpg
+32,PC-DENT,PC-SHARIA,Normal,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+33,PC-DENT,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+34,PC-SHARIA,PC-ARCH,Normal,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+35,PC-ARCH,PC-SHARIA,Reverse,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+36,PC-ARAB,PC-ENG,Reverse,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+37,PC-BUS,PC-MED,Reverse,Successful,1,1,0,2026-12-12T22:08:00,pairs05.jpg
+38,PC-IT1,PC-CS1,Fa0/23 down,Successful,1,1,0,2026-12-12T22:09:29,failover.jpg
+39,PC-IT1,PC-CS1,Fa0/23 up,Successful,1,1,0,2026-12-12T22:10:33,restored.jpg
+40,PC-IT1,PC-CS1,Core 1 isolated,Failed,1,0,1,2026-12-12T22:13:17,core-test.jpg
+41,PC-IT1,PC-CS1,Core 1 isolated,Failed,1,0,1,2026-12-12T22:13:54,core-retry.jpg
+42,PC-IT1,PC-CS1,Core 1 isolated,Failed,1,0,1,2026-12-12T22:25:28,core-third.jpg
+43,PC-IT1,PC-CS1,Core 1 restored,Failed,1,0,1,2026-12-12T22:26:16,post-core.jpg
+44,PC-IT1,PC-CS1,Core 1 restored,Failed,1,0,1,2026-12-12T22:26:39,post-retry.jpg

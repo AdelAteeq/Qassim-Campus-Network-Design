@@ -2,7 +2,7 @@
 
 An academic network engineering project for COE 492, designed and implemented in Cisco Packet Tracer. The topology connects eight college networks and an IT Data Center using a three-layer hierarchical architecture.
 
-> Repository setup: the simulation, diagrams and report are pending upload.
+> [Design report](docs/QU_Design_Report.pdf) · [Simulation](simulation/QU_Network.pkt) · [Implemented topology](diagrams/QU_Implemented.drawio)
 
 ## Network architecture
 
@@ -45,21 +45,24 @@ The remaining 136 addresses are reserved for future expansion. This is an academ
 | File | Description |
 | --- | --- |
 | `simulation/QU_Network.pkt` | Configured network project |
-| `diagrams/QU_Logical.drawio` | Editable three-layer diagram |
-| `diagrams/QU_Physical.drawio` | Editable geographic design |
-| `diagrams/QU_Physical_Map.png` | Campus map with link legend |
+| `diagrams/QU_Implemented.drawio` | Editable topology with 47 Ethernet links |
+| `verification/` | Addressing, link inventory, path matrix and individual ICMP events |
 | `docs/QU_Design_Report.pdf` | Addressing plan, implementation, verification captures and design benefits |
 
 ## Running the simulation
 
-1. Open `simulation/QU_Network.pkt` in Cisco Packet Tracer (8.x or compatible later version).
+1. Open `simulation/QU_Network.pkt` in Cisco Packet Tracer (tested in 9.0.0).
 2. Inspect VLAN assignments, trunk ports and core SVIs.
 3. Test connectivity between the IT, CS and CE VLANs and the Data Center server at `197.12.23.52`.
 4. Review HSRP with `show standby brief` and test a redundant link in a saved copy of the project.
 
 ## Verification and limitations
 
-The report documents observed connectivity, VLAN/trunk status and redundancy tests. Some earlier inter-college pings showed packet loss, and not all required screenshots were retained. Repeat the tests before claiming complete zero-loss verification. The simulation has not been independently rerun during repository packaging.
+On 12 December 2026, 27 of 30 required paths answered the first ICMP Simple PDU. Three answered on retry. Each probe represents one packet. IT1 also reached the server over HTTP.
+
+IT1 reached CS1 with the IT access switch's Fa0/23 down and again after restoration. During CORE-SW1 isolation, CORE-SW2 became active for all 11 HSRP groups. IT1 to CS1 failed three times during isolation and twice after restoration (events 40–44). Forwarding recovery remains unresolved. The saved simulation preserves the original port states.
+
+The public report includes cropped simulator captures. Evidence filenames in the CSV files refer to the private archive. Physical routes and building locations remain unverified.
 
 ## Design benefits
 
