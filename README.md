@@ -1,10 +1,12 @@
 # Campus Network Design — Qassim University
 
+**Domain:** Network Engineering · **Status:** Academic simulation
+
 An academic network engineering project for COE 492, designed and implemented in Cisco Packet Tracer. The topology connects eight college networks and an IT Data Center using a three-layer hierarchical architecture.
 
 > [Design report](docs/QU_Design_Report.pdf) · [Simulation](simulation/QU_Network.pkt) · [Implemented topology](diagrams/QU_Implemented.drawio)
 
-## Network architecture
+## Architecture
 
 | Layer | Implementation |
 | --- | --- |
@@ -40,7 +42,7 @@ An academic network engineering project for COE 492, designed and implemented in
 
 The remaining 136 addresses are reserved for future expansion. This is an academic simulation, not a production deployment.
 
-## Project files
+## Repository Contents
 
 | File | Description |
 | --- | --- |
@@ -50,14 +52,14 @@ The remaining 136 addresses are reserved for future expansion. This is an academ
 | `verification/` | Addressing, link inventory, path matrix and individual ICMP events |
 | `docs/QU_Design_Report.pdf` | Addressing plan, implementation, verification captures and design benefits |
 
-## Running the simulation
+## Getting Started
 
 1. Open `simulation/QU_Network.pkt` in Cisco Packet Tracer (tested in 9.0.0).
 2. Inspect VLAN assignments, trunk ports and core SVIs.
 3. Test connectivity between the IT, CS and CE VLANs and the Data Center server at `197.12.23.52`.
 4. Review HSRP with `show standby brief` and test a redundant link in a saved copy of the project.
 
-## Verification and limitations
+## Results & Validation
 
 On 12 December 2026, 27 of 30 required paths answered the first ICMP Simple PDU. Three answered on retry. Each probe represents one packet. IT1 also reached the server over HTTP.
 
@@ -77,10 +79,14 @@ CORE-SW2 became active for all 11 HSRP groups and the spanning-tree root for VLA
 
 The public report includes cropped simulator captures. Evidence filenames in the CSV files refer to the private archive. The [site register](verification/Site_links.csv) identifies a primary and a distinct backup aggregation node for all eight colleges. These numbers identify objects in the site drawing, separate from the Packet Tracer switch numbering. The Arabic Language links now terminate on the switch symbol, with the label self-loop removed. Solid blue and dashed red distinguish the two paths. Physical routes and building locations remain unverified.
 
-## Design benefits
+## Engineering Benefits
 
 The layered architecture supports future growth, easier troubleshooting, department separation and reduced disruption from individual link failures. Redundancy increases initial equipment costs but may reduce downtime; financial savings were not measured.
 
-## Privacy
+## Limitations & Privacy
 
 The portfolio copy omits the student ID. It presents an academic simulation rather than an official university network deployment.
+
+## Author
+
+[Adel Bin Ateeq](https://github.com/AdelAteeq) · Computer Engineering, Qassim University.
